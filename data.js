@@ -1,58 +1,76 @@
-// Equipment Database extracted from GL1Z Data
+cat << 'EOF' > data.js
 const equipmentData = {
-  "101-F-502": {
-    name: "Absorbeur de MEA",
-    volume: 173,
-    service: "MEA",
-    bolts: "1-1/8\"",
-    wrench: "1-13/16\"",
-    lifting: "Heavy (Spreader Beam + 17T Shackles + 100T Crane)",
-    insulation: "Standard Protection",
-    pid_link: "#", // To be replaced with Drive Link
-    dcs_link: "#"  // To be replaced with Drive Link
-  },
-  "106-E-05.20": {
-    name: "Main Cryogenic Heat Exchanger",
-    volume: 395.5,
-    service: "GNL-MCR",
-    bolts: "1-1/4\"",
-    wrench: "2\"",
-    lifting: "Critical Lift (Dual Crane / Specialized Rigging)",
-    insulation: "Cold Insulation (Cellular Glass + Al Cladding)",
-    pid_link: "#",
-    dcs_link: "#"
-  },
-  "103-F-05.16": {
-    name: "Colonne de purge de propane",
-    volume: 0.8,
-    service: "Propane",
+  "E-501": {
+    name: "Condenseur de tête",
+    unit: "Décarbonatation",
+    service: "MEA / Gaz Acide",
+    volume: "N/A",
     bolts: "3/4\"",
     wrench: "1-1/4\"",
-    lifting: "Light (Webbing Slings + 2T Shackles + Forklift)",
-    insulation: "Cold Insulation (Polyurethane)",
-    pid_link: "#",
-    dcs_link: "#"
+    lifting: "Light (Webbing Slings + 2T Shackles)",
+    insulation: "Standard Protection",
+    pid_link: "./assets/pids/E-501.pdf",
+    dcs_link: "./assets/dcs/decarbonation-01.jpg"
   },
-  "101-F-501": {
-    name: "Régénérateur de MEA",
-    volume: 27,
-    service: "MEA",
+  "E-502": {
+    name: "Rebouilleur MEA",
+    unit: "Décarbonatation",
+    service: "MEA / Vapeur",
+    volume: "N/A",
     bolts: "7/8\"",
     wrench: "1-7/16\"",
-    lifting: "Medium (Wire Rope Slings + 6.5T Shackles + 50T Crane)",
-    insulation: "Standard Protection",
-    pid_link: "#",
-    dcs_link: "#"
+    lifting: "Medium (Wire Rope Slings)",
+    insulation: "Hot Insulation (Mineral Wool + SS Cladding)",
+    pid_link: "./assets/pids/E-502.pdf",
+    dcs_link: "./assets/dcs/decarbonation-2.jpg"
+  },
+  "X04-E-05.24": {
+    name: "Réfrigérant MCR du propane",
+    unit: "Propane",
+    service: "Hydrocarbure Propane",
+    volume: 6.5,
+    bolts: "1-1/8\"",
+    wrench: "1-13/16\"",
+    lifting: "Heavy Lift (Spreader Beam)",
+    insulation: "Cold Insulation (Cellular Glass)",
+    pid_link: "./assets/pids/X04-E-05.24.pdf",
+    dcs_link: "./assets/dcs/propane-1.jpg"
+  },
+  "E-07.39": {
+    name: "Rebouilleur du Dépropaniseur",
+    unit: "Fractionnement",
+    service: "Hydrocarbure",
+    volume: "N/A",
+    bolts: "3/4\"",
+    wrench: "1-1/4\"",
+    lifting: "Medium Lift",
+    insulation: "Cold Insulation (Polyurethane)",
+    pid_link: "./assets/pids/E-07.39.pdf",
+    dcs_link: "./assets/dcs/depropanisation.jpg"
+  },
+  "X06-E-05.30": {
+    name: "Feed Reject Gas Exchanger",
+    unit: "Liquéfaction",
+    service: "GN-MCR",
+    volume: 31,
+    bolts: "1-1/4\"",
+    wrench: "2\"",
+    lifting: "Critical Lift (Dual Crane)",
+    insulation: "Cold Insulation (Cellular Glass + Al Cladding)",
+    pid_link: "./assets/pids/X06-E-05.30.pdf",
+    dcs_link: "./assets/dcs/liquefaction-1.jpg"
   },
   "E-506": {
     name: "Surchauffeur",
-    volume: 15.5,
+    unit: "Décarbonatation",
     service: "Vapeur",
+    volume: 15.5,
     bolts: "1-1/8\"",
     wrench: "1-13/16\"",
     lifting: "Medium (Wire Rope Slings)",
     insulation: "Hot Insulation (Mineral Wool + SS Cladding)",
-    pid_link: "#",
-    dcs_link: "#"
+    pid_link: "./assets/pids/E-506.pdf",
+    dcs_link: "./assets/dcs/decarbonation-01.jpg"
   }
 };
+EOF
