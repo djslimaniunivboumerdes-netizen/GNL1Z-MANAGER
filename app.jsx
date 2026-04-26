@@ -1,7 +1,7 @@
 cat << 'EOF' > app.jsx
 function App() {
   const [selectedTag, setSelectedTag] = React.useState("E-501");
-  const data = equipmentData[selectedTag];
+  const data = window.equipmentData[selectedTag];
 
   return (
     <div className="max-w-6xl mx-auto p-4 md:p-8 font-sans">

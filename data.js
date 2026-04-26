@@ -1,5 +1,5 @@
 cat << 'EOF' > data.js
-const equipmentData = {
+window.equipmentData = {
   "E-501": {
     name: "Condenseur de tête",
     unit: "Décarbonatation",
